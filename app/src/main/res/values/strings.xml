@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ThousandCourses2</string>
+    <string name="main_menu_text">Главная</string>
+    <string name="account_menu_text">Аккаунт</string>
+</resources>

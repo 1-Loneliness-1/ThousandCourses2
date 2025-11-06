@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingHorizontal="@dimen/padding_16"
+        android:paddingTop="@dimen/padding_16"
+        android:background="@color/dark"
+        tools:context=".ui.list.CoursesFragment">
+
+        <EditText
+            android:id="@+id/etSearch"
+            style="@style/SearchEditText"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/bFilter"
+            app:layout_constraintTop_toTopOf="@id/bFilter"
+            app:layout_constraintBottom_toBottomOf="@id/bFilter"
+            android:layout_marginEnd="@dimen/padding_8"
+            android:drawableStart="@drawable/search"
+            android:drawablePadding="12dp"
+            android:paddingStart="16dp"
+            android:hint="@string/search" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/bFilter"
+            style="@style/SearchEditText"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:enabled="false"
+            app:icon="@drawable/filter"
+            app:iconTint="@color/white"
+            android:gravity="center"
+            android:padding="18dp"
+            app:backgroundTint="@color/dark_gray" />
+
+        <TextView
+            android:id="@+id/tvFilter"
+            style="?attr/coreUiTextAppearanceButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/etSearch"
+            app:layout_constraintEnd_toEndOf="@id/bFilter"
+            app:layout_constraintTop_toBottomOf="@id/bFilter"
+            android:layout_marginTop="@dimen/padding_16"
+            app:layout_constraintHorizontal_bias="1"
+            android:text="@string/filter_by_adding_date"
+            android:textColor="@color/green"
+            android:drawableEnd="@drawable/arrow_down_up"
+            android:drawablePadding="4dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvFoundedCourses"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvFilter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginTop="@dimen/padding_16"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

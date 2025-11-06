@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="GreenButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textAppearance">?attr/coreUiTextAppearanceButton</item>
+        <item name="backgroundTint">@color/green</item>
+        <item name="android:background">@drawable/light_gray_et_background</item>
+    </style>
+</resources>

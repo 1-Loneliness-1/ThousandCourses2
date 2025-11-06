@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomBottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemPaddingBottom">@dimen/padding_8</item>
+    </style>
+
+    <style name="BottomMenuText" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/roboto_semibold</item>
+        <item name="android:fontWeight">600</item>
+        <item name="android:textSize">@dimen/text_size_12</item>
+        <item name="android:lineHeight">@dimen/line_height_16</item>
+    </style>
+
+    <style name="HeadLineText">
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_28</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:lineHeight">@dimen/line_height_36</item>
+        <item name="android:letterSpacing">0.0</item>
+    </style>
+
+    <style name="BodySmallText">
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:textSize">@dimen/text_size_12</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:lineHeight">@dimen/line_height_16</item>
+    </style>
+
+    <style name="BodyMediumText">
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_14</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:lineHeight">@dimen/line_height_20</item>
+    </style>
+
+    <style name="CaptionText">
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:textSize">@dimen/text_size_12</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:lineHeight">@dimen/line_height_14</item>
+    </style>
+
+    <style name="TitleMediumText">
+        <item name="android:fontFamily">@font/roboto_medium</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_16</item>
+        <item name="android:fontWeight">500</item>
+        <item name="android:lineHeight">@dimen/line_height_18</item>
+    </style>
+
+    <style name="TitleLargeText">
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:lineHeight">28dp</item>
+    </style>
+
+    <style name="ButtonSmallText">
+        <item name="android:fontFamily">@font/roboto_semibold</item>
+        <item name="android:textSize">@dimen/text_size_12</item>
+        <item name="android:fontWeight">600</item>
+        <item name="android:lineHeight">@dimen/line_height_15</item>
+    </style>
+
+    <style name="ButtonText">
+        <item name="android:fontFamily">@font/roboto_medium</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_14</item>
+        <item name="android:fontWeight">500</item>
+        <item name="android:lineHeight">@dimen/line_height_20</item>
+    </style>
+
+    <style name="SearchText">
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_14</item>
+        <item name="android:lineHeight">@dimen/line_height_18</item>
+        <item name="android:fontWeight">400</item>
+    </style>
+</resources>

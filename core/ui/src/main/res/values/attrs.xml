@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="coreUiTextAppearanceHeadline" format="reference" />
+    <attr name="coreUiTextAppearanceBodySmall" format="reference" />
+    <attr name="coreUiTextAppearanceBodyMedium" format="reference" />
+    <attr name="coreUiTextAppearanceButtonSmall" format="reference" />
+    <attr name="coreUiTextAppearanceButton" format="reference" />
+    <attr name="coreUiTextAppearanceCaption" format="reference" />
+    <attr name="coreUiTextAppearanceTitleMedium" format="reference" />
+    <attr name="coreUiTextAppearanceTitleLarge" format="reference" />
+</resources>

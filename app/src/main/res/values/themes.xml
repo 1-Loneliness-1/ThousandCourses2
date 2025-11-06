@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.ThousandCourses2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/dark</item>
+        <item name="coreUiTextAppearanceBodySmall">@style/BodySmallText</item>
+        <item name="coreUiTextAppearanceBodyMedium">@style/BodyMediumText</item>
+        <item name="coreUiTextAppearanceCaption">@style/CaptionText</item>
+        <item name="coreUiTextAppearanceTitleMedium">@style/TitleMediumText</item>
+        <item name="coreUiTextAppearanceTitleLarge">@style/TitleLargeText</item>
+        <item name="coreUiTextAppearanceButtonSmall">@style/ButtonSmallText</item>
+        <item name="coreUiTextAppearanceButton">@style/ButtonText</item>
+        <item name="coreUiTextAppearanceHeadline">@style/HeadLineText</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SearchEditText" parent="LightGrayEditText">
+        <item name="android:textAppearance">@style/SearchText</item>
+        <item name="android:textColorHint">@color/alpha_white</item>
+        <item name="android:background">@drawable/search_et_bg</item>
+        <item name="android:backgroundTint">@color/dark_gray</item>
+        <item name="android:alpha">1</item>
+    </style>
+</resources>
